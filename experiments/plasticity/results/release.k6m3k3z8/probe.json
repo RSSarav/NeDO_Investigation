@@ -1,0 +1,14 @@
+{
+  "standalone": {
+    "source": "standalone.6v24kbv0/hinge.csv",
+    "rows": 635,
+    "max_error": 3.080882933215179e-07,
+    "max_gap": 0.0
+  },
+  "newton": {
+    "source": "newton.ddtg5z47/hinge.csv",
+    "rows": 635,
+    "max_error": 4.944112172999837e-07,
+    "max_gap": 0.0
+  }
+}

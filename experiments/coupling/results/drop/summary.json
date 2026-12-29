@@ -1,0 +1,10 @@
+{
+  "peak_export_n": 16.024028778076172,
+  "max_diff_m": 0.0,
+  "max_held_drift_m": 0.0,
+  "peak_inferred_n": 1.7763568394002506e-16,
+  "final_drop_mm": 3.2700000000000022,
+  "nodes": 2646,
+  "mujoco": "3.17.0",
+  "newton": "1.8.0"
+}

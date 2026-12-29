@@ -1,0 +1,7 @@
+{
+  "nvml_process_peak_mib": 914.0,
+  "torch_max_allocated_mib": 316.7,
+  "torch_max_reserved_mib": 356.0,
+  "gpu": "NVIDIA RTX 6000 Ada Generation",
+  "warp_mempool_high_mib": 1.4
+}

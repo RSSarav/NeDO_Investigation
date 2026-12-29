@@ -1,0 +1,7 @@
+/submodules/nedo-examples/
+__pycache__/
+.DS_Store
+.publish/
+documentation/06_d3_execution_runbook.md
+documentation/AGENTS.md
+experiments/performance/results/**/rollout.npz

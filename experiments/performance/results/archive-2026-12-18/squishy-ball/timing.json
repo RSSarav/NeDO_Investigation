@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "error": null,
+  "wall_seconds": 23.8,
+  "steps_total": 1200,
+  "first_window_steps": 30,
+  "first_window_ms_per_step": 283.5330667323433,
+  "steady_steps": 1170,
+  "ms_per_step_avg": 7.154655799172166,
+  "ms_per_step_max_window": 23.23332703478324,
+  "ms_per_step_min_window": 5.766126598852376,
+  "windows": 39
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 300" role="img" aria-labelledby="title desc">
+  <title id="title">Computer time to calculate one second of motion</title>
+  <desc id="desc">Shirt 0.20 seconds, sheets 0.81 seconds, and ball 2.18 seconds. Only the ball is slower than real time.</desc>
+  <rect width="940" height="300" rx="12" fill="#f6f8fa"/>
+  <g font-family="Arial, sans-serif" fill="#183248">
+    <text x="28" y="38" font-size="22" font-weight="bold">Computer time for one second of simulated motion</text>
+    <g font-size="17">
+      <text x="28" y="114">Shirt</text><text x="28" y="174">Five sheets</text><text x="28" y="234">Soft ball</text>
+      <path stroke="#c2cdd6" d="M180 80V257 M740 80V257"/>
+      <rect x="180" y="92" width="56" height="30" fill="#08776e"/>
+      <rect x="180" y="152" width="226" height="30" fill="#08776e"/>
+      <rect x="180" y="212" width="611" height="30" fill="#b54a22"/>
+      <path stroke="#183248" stroke-dasharray="5 4" stroke-width="2" d="M460 78V257"/>
+      <text x="460" y="69" text-anchor="middle" font-weight="bold">Real-time limit</text>
+      <g font-weight="bold"><text x="247" y="114">0.20 s</text><text x="415" y="174" text-anchor="end" fill="white" dx="-18">0.81 s</text><text x="802" y="234">2.18 s</text></g>
+      <g text-anchor="middle"><text x="180" y="280">0</text><text x="460" y="280">1 second</text><text x="740" y="280">2 seconds</text></g>
+    </g>
+  </g>
+</svg>

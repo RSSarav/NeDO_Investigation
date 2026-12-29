@@ -1,0 +1,9 @@
+[submodule "submodules/nedo"]
+ path = submodules/nedo
+ url = https://github.com/zhojyu/nedo.git
+[submodule "submodules/newton"]
+ path = submodules/newton
+ url = https://github.com/newton-physics/newton.git
+[submodule "submodules/newton-neural"]
+ path = submodules/newton-neural
+ url = https://github.com/newton-physics/newton-neural.git

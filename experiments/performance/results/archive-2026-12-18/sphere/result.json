@@ -1,0 +1,10 @@
+{
+  "case": "sphere",
+  "weights": "/home/rsarav/0_projects/nedo/src/nedo/checkpoints/2026-12-05.pt",
+  "collision_backend": "counting",
+  "steps": 1800,
+  "total_steps": 1800,
+  "status": "complete",
+  "failure": null,
+  "seconds": 6.649
+}

@@ -1,0 +1,98 @@
+{
+  "plan": {
+    "base_config": "../../config.yaml",
+    "material": {
+      "density": 0.4,
+      "tri_ke": 20.0,
+      "tri_ka": 40.0,
+      "edge_ke": 0.003,
+      "cloth_friction": 0.6
+    },
+    "solver": {
+      "iterations": 15
+    },
+    "save_stride": 10,
+    "check_stride": 60,
+    "scene": {
+      "type": "cloth_sphere",
+      "side": 1.1,
+      "resolution": 51,
+      "layers": 5,
+      "layer_gap": 0.008,
+      "layer_rotation_step_degrees": 18.0,
+      "height": 0.1,
+      "sphere_radius": 0.2,
+      "sphere_subdivisions": 4,
+      "ground_side": 3.6,
+      "ground_thickness": 0.1,
+      "settle_seconds": 2.0,
+      "rotation_seconds": 2.0,
+      "hold_seconds": 2.0
+    },
+    "render": {
+      "center": [
+        0,
+        0.35,
+        0
+      ],
+      "parallel_scale": 0.85,
+      "direction": [
+        2.0,
+        1.2,
+        3.0
+      ]
+    }
+  },
+  "config": {
+    "network": {
+      "width": 96,
+      "depth": 1,
+      "initial_scale": 0.0001
+    },
+    "material": {
+      "density": 0.4,
+      "tri_ke": 20.0,
+      "tri_ka": 40.0,
+      "edge_ke": 0.003,
+      "friction": 0.6,
+      "cloth_friction": 0.6
+    },
+    "physics": {
+      "dt": 0.0033333333333333335,
+      "gravity": 9.81,
+      "damping_rate": 0.0,
+      "body_contact_radius": 0.002,
+      "body_contact_stiffness": 1000.0,
+      "cloth_contact_radius": 0.002,
+      "cloth_contact_stiffness": 1000.0,
+      "friction_eps": 0.01
+    },
+    "solver": {
+      "iterations": 15,
+      "cuda_graph": true,
+      "reuse_contacts": true,
+      "dat": true,
+      "query_radius": 0.02,
+      "dat_gamma": 0.85,
+      "initialization": "adaptive",
+      "rest_exclusion_radius": 0.0,
+      "filter_rings": 2,
+      "edge_eps": 1e-05,
+      "vt_buffer_size": null,
+      "ee_buffer_size": null,
+      "grid_row_reserve": null,
+      "graph_pair_reserve": null,
+      "collision_backend": "counting"
+    }
+  },
+  "vertices": 13005,
+  "dtype": "torch.float32",
+  "triangles": 25000,
+  "body_faces": 5888,
+  "tets": 0,
+  "hashes": {
+    "/home/rsarav/0_projects/NeDO_Investigation_workspace/Sharpa/projects/NeDO_Investigation/submodules/nedo/examples/configs/sphere.yaml": "c44461afc7d1239d258bced505c65ae5e71282bb0f68615d705526240ce511a5",
+    "/home/rsarav/0_projects/NeDO_Investigation_workspace/Sharpa/projects/NeDO_Investigation/submodules/nedo/config.yaml": "979496640498ebc162ce6fdc87cf61f1a8a06f52e684d60b1ecdf4e572908255",
+    "/home/rsarav/0_projects/NeDO_Investigation_workspace/Sharpa/projects/NeDO_Investigation/submodules/nedo/checkpoints/2026-12-05.pt": "2be06733c735120e89ad008b1a79e216290a3026db9b83d5cb6389e06b3c498f"
+  }
+}

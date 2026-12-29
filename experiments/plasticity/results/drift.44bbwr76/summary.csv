@@ -1,0 +1,7 @@
+contact,tilt_deg,iterations,first_move_m,pin_drift_m,first_tip_deg,tip_100ms_deg,tip_4s_deg,tail_range_deg
+True,0,15,0.0001313625,0.0,-0.02212386,-31.184437,-77.2056,6.8052216
+False,0,15,0.00012641617,0.0,0.009802114,nan,nan,nan
+False,0.001,15,0.00014107092,0.0,0.011505991,nan,nan,nan
+False,-0.001,15,0.0001488137,0.0,0.0057205665,89.99929,89.99929,0.0
+False,0,60,0.70145226,0.0,73.99582,nan,nan,nan
+False,135,15,0.0010149752,0.0,134.99112,-46.243206,nan,nan

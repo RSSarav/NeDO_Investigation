@@ -1,0 +1,7 @@
+numpy==2.6.0
+mitsuba==3.7.1
+trimesh==5.2.6
+scipy==1.18.1
+imageio-ffmpeg==0.8.2
+drjit==1.2.0
+pillow==13.0.0

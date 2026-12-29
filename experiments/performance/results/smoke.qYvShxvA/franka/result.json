@@ -1,0 +1,10 @@
+{
+  "case": "franka",
+  "weights": "/home/rsarav/0_projects/NeDO_Investigation_workspace/Sharpa/projects/NeDO_Investigation/submodules/nedo/checkpoints/2026-12-05.pt",
+  "collision_backend": "counting",
+  "steps": 10140,
+  "total_steps": 10140,
+  "status": "complete",
+  "failure": null,
+  "seconds": 9.279
+}

@@ -1,0 +1,10 @@
+{
+  "case": "squishy-ball",
+  "weights": "/home/rsarav/0_projects/NeDO_Investigation_workspace/Sharpa/projects/NeDO_Investigation/submodules/nedo/checkpoints/2026-12-05.pt",
+  "collision_backend": "counting",
+  "steps": 1200,
+  "total_steps": 1200,
+  "status": "complete",
+  "failure": null,
+  "seconds": 9.267
+}

@@ -1,0 +1,10 @@
+{
+  "gpu": "NVIDIA RTX 6000 Ada Generation",
+  "torch": "2.14.1+cu126",
+  "cuda": "12.6",
+  "loaded_ns": 1289378365761626,
+  "seed": 0,
+  "dt": 0.0033333333333333335,
+  "allocated": 148168704,
+  "reserved": 197132288
+}
